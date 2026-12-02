@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/help/programs/snake-game-cpp/build",
+  "command": "/usr/bin/c++  -I/home/help/programs/snake-game-cpp/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/snake_game.dir/src/Renderer.cpp.o -c /home/help/programs/snake-game-cpp/src/Renderer.cpp",
+  "file": "/home/help/programs/snake-game-cpp/src/Renderer.cpp",
+  "output": "CMakeFiles/snake_game.dir/src/Renderer.cpp.o"
+},
+{
+  "directory": "/home/help/programs/snake-game-cpp/build",
+  "command": "/usr/bin/c++  -I/home/help/programs/snake-game-cpp/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/snake_game.dir/src/main.cpp.o -c /home/help/programs/snake-game-cpp/src/main.cpp",
+  "file": "/home/help/programs/snake-game-cpp/src/main.cpp",
+  "output": "CMakeFiles/snake_game.dir/src/main.cpp.o"
+}
+]

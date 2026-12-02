@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/snake_game.dir/link.d CMakeFiles/snake_game.dir/src/Renderer.cpp.o CMakeFiles/snake_game.dir/src/main.cpp.o -o snake_game  /usr/lib/libSDL2-2.0.so.0.3200.74 /usr/lib/libSDL2main.a
