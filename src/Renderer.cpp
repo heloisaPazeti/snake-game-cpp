@@ -1,4 +1,4 @@
-#include "Renderer.h"
+#include "Renderer.hpp"
 #include <SDL.h>
 #include <SDL_hints.h>
 #include <SDL_render.h>

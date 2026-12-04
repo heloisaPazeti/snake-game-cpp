@@ -72,10 +72,38 @@ include CMakeFiles/snake_game.dir/flags.make
 CMakeFiles/snake_game.dir/codegen:
 .PHONY : CMakeFiles/snake_game.dir/codegen
 
+CMakeFiles/snake_game.dir/src/Body.cpp.o: CMakeFiles/snake_game.dir/flags.make
+CMakeFiles/snake_game.dir/src/Body.cpp.o: /home/help/programs/snake-game-cpp/src/Body.cpp
+CMakeFiles/snake_game.dir/src/Body.cpp.o: CMakeFiles/snake_game.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/help/programs/snake-game-cpp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/snake_game.dir/src/Body.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake_game.dir/src/Body.cpp.o -MF CMakeFiles/snake_game.dir/src/Body.cpp.o.d -o CMakeFiles/snake_game.dir/src/Body.cpp.o -c /home/help/programs/snake-game-cpp/src/Body.cpp
+
+CMakeFiles/snake_game.dir/src/Body.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake_game.dir/src/Body.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/help/programs/snake-game-cpp/src/Body.cpp > CMakeFiles/snake_game.dir/src/Body.cpp.i
+
+CMakeFiles/snake_game.dir/src/Body.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake_game.dir/src/Body.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/help/programs/snake-game-cpp/src/Body.cpp -o CMakeFiles/snake_game.dir/src/Body.cpp.s
+
+CMakeFiles/snake_game.dir/src/Game.cpp.o: CMakeFiles/snake_game.dir/flags.make
+CMakeFiles/snake_game.dir/src/Game.cpp.o: /home/help/programs/snake-game-cpp/src/Game.cpp
+CMakeFiles/snake_game.dir/src/Game.cpp.o: CMakeFiles/snake_game.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/help/programs/snake-game-cpp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/snake_game.dir/src/Game.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake_game.dir/src/Game.cpp.o -MF CMakeFiles/snake_game.dir/src/Game.cpp.o.d -o CMakeFiles/snake_game.dir/src/Game.cpp.o -c /home/help/programs/snake-game-cpp/src/Game.cpp
+
+CMakeFiles/snake_game.dir/src/Game.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake_game.dir/src/Game.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/help/programs/snake-game-cpp/src/Game.cpp > CMakeFiles/snake_game.dir/src/Game.cpp.i
+
+CMakeFiles/snake_game.dir/src/Game.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake_game.dir/src/Game.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/help/programs/snake-game-cpp/src/Game.cpp -o CMakeFiles/snake_game.dir/src/Game.cpp.s
+
 CMakeFiles/snake_game.dir/src/Renderer.cpp.o: CMakeFiles/snake_game.dir/flags.make
 CMakeFiles/snake_game.dir/src/Renderer.cpp.o: /home/help/programs/snake-game-cpp/src/Renderer.cpp
 CMakeFiles/snake_game.dir/src/Renderer.cpp.o: CMakeFiles/snake_game.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/help/programs/snake-game-cpp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/snake_game.dir/src/Renderer.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/help/programs/snake-game-cpp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/snake_game.dir/src/Renderer.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake_game.dir/src/Renderer.cpp.o -MF CMakeFiles/snake_game.dir/src/Renderer.cpp.o.d -o CMakeFiles/snake_game.dir/src/Renderer.cpp.o -c /home/help/programs/snake-game-cpp/src/Renderer.cpp
 
 CMakeFiles/snake_game.dir/src/Renderer.cpp.i: cmake_force
@@ -86,10 +114,24 @@ CMakeFiles/snake_game.dir/src/Renderer.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake_game.dir/src/Renderer.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/help/programs/snake-game-cpp/src/Renderer.cpp -o CMakeFiles/snake_game.dir/src/Renderer.cpp.s
 
+CMakeFiles/snake_game.dir/src/Snake.cpp.o: CMakeFiles/snake_game.dir/flags.make
+CMakeFiles/snake_game.dir/src/Snake.cpp.o: /home/help/programs/snake-game-cpp/src/Snake.cpp
+CMakeFiles/snake_game.dir/src/Snake.cpp.o: CMakeFiles/snake_game.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/help/programs/snake-game-cpp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/snake_game.dir/src/Snake.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake_game.dir/src/Snake.cpp.o -MF CMakeFiles/snake_game.dir/src/Snake.cpp.o.d -o CMakeFiles/snake_game.dir/src/Snake.cpp.o -c /home/help/programs/snake-game-cpp/src/Snake.cpp
+
+CMakeFiles/snake_game.dir/src/Snake.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake_game.dir/src/Snake.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/help/programs/snake-game-cpp/src/Snake.cpp > CMakeFiles/snake_game.dir/src/Snake.cpp.i
+
+CMakeFiles/snake_game.dir/src/Snake.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake_game.dir/src/Snake.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/help/programs/snake-game-cpp/src/Snake.cpp -o CMakeFiles/snake_game.dir/src/Snake.cpp.s
+
 CMakeFiles/snake_game.dir/src/main.cpp.o: CMakeFiles/snake_game.dir/flags.make
 CMakeFiles/snake_game.dir/src/main.cpp.o: /home/help/programs/snake-game-cpp/src/main.cpp
 CMakeFiles/snake_game.dir/src/main.cpp.o: CMakeFiles/snake_game.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/help/programs/snake-game-cpp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/snake_game.dir/src/main.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/help/programs/snake-game-cpp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/snake_game.dir/src/main.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake_game.dir/src/main.cpp.o -MF CMakeFiles/snake_game.dir/src/main.cpp.o.d -o CMakeFiles/snake_game.dir/src/main.cpp.o -c /home/help/programs/snake-game-cpp/src/main.cpp
 
 CMakeFiles/snake_game.dir/src/main.cpp.i: cmake_force
@@ -102,20 +144,26 @@ CMakeFiles/snake_game.dir/src/main.cpp.s: cmake_force
 
 # Object files for target snake_game
 snake_game_OBJECTS = \
+"CMakeFiles/snake_game.dir/src/Body.cpp.o" \
+"CMakeFiles/snake_game.dir/src/Game.cpp.o" \
 "CMakeFiles/snake_game.dir/src/Renderer.cpp.o" \
+"CMakeFiles/snake_game.dir/src/Snake.cpp.o" \
 "CMakeFiles/snake_game.dir/src/main.cpp.o"
 
 # External object files for target snake_game
 snake_game_EXTERNAL_OBJECTS =
 
+snake_game: CMakeFiles/snake_game.dir/src/Body.cpp.o
+snake_game: CMakeFiles/snake_game.dir/src/Game.cpp.o
 snake_game: CMakeFiles/snake_game.dir/src/Renderer.cpp.o
+snake_game: CMakeFiles/snake_game.dir/src/Snake.cpp.o
 snake_game: CMakeFiles/snake_game.dir/src/main.cpp.o
 snake_game: CMakeFiles/snake_game.dir/build.make
 snake_game: CMakeFiles/snake_game.dir/compiler_depend.ts
 snake_game: /usr/lib/libSDL2-2.0.so.0.3200.74
 snake_game: /usr/lib/libSDL2main.a
 snake_game: CMakeFiles/snake_game.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/help/programs/snake-game-cpp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable snake_game"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/help/programs/snake-game-cpp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable snake_game"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/snake_game.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

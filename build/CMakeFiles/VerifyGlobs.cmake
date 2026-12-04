@@ -4,7 +4,10 @@
 # SOURCES at CMakeLists.txt:13 (file)
 file(GLOB NEW_GLOB LIST_DIRECTORIES true "/home/help/programs/snake-game-cpp/src/*.cpp")
 set(OLD_GLOB
+  "/home/help/programs/snake-game-cpp/src/Body.cpp"
+  "/home/help/programs/snake-game-cpp/src/Game.cpp"
   "/home/help/programs/snake-game-cpp/src/Renderer.cpp"
+  "/home/help/programs/snake-game-cpp/src/Snake.cpp"
   "/home/help/programs/snake-game-cpp/src/main.cpp"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")

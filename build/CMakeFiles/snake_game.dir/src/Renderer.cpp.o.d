@@ -1,7 +1,7 @@
 CMakeFiles/snake_game.dir/src/Renderer.cpp.o: \
  /home/help/programs/snake-game-cpp/src/Renderer.cpp \
  /usr/include/stdc-predef.h \
- /home/help/programs/snake-game-cpp/include/Renderer.h \
+ /home/help/programs/snake-game-cpp/include/Renderer.hpp \
  /usr/include/SDL2/SDL.h /usr/include/SDL2/SDL_main.h \
  /usr/include/SDL2/SDL_stdinc.h /usr/include/SDL2/SDL_config.h \
  /usr/include/SDL2/SDL_platform.h /usr/include/SDL2/begin_code.h \

@@ -8,7 +8,10 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/help/programs/snake-game-cpp/src/Body.cpp" "CMakeFiles/snake_game.dir/src/Body.cpp.o" "gcc" "CMakeFiles/snake_game.dir/src/Body.cpp.o.d"
+  "/home/help/programs/snake-game-cpp/src/Game.cpp" "CMakeFiles/snake_game.dir/src/Game.cpp.o" "gcc" "CMakeFiles/snake_game.dir/src/Game.cpp.o.d"
   "/home/help/programs/snake-game-cpp/src/Renderer.cpp" "CMakeFiles/snake_game.dir/src/Renderer.cpp.o" "gcc" "CMakeFiles/snake_game.dir/src/Renderer.cpp.o.d"
+  "/home/help/programs/snake-game-cpp/src/Snake.cpp" "CMakeFiles/snake_game.dir/src/Snake.cpp.o" "gcc" "CMakeFiles/snake_game.dir/src/Snake.cpp.o.d"
   "/home/help/programs/snake-game-cpp/src/main.cpp" "CMakeFiles/snake_game.dir/src/main.cpp.o" "gcc" "CMakeFiles/snake_game.dir/src/main.cpp.o.d"
   "" "snake_game" "gcc" "CMakeFiles/snake_game.dir/link.d"
   )
