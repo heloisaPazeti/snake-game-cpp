@@ -1871,7 +1871,7 @@ snake_game: /usr/lib/Scrt1.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/libstdc++.so \
   /usr/lib/ld-linux-x86-64.so.2 \
-  /usr/lib/libSDL2-2.0.so.0.3200.74 \
+  /usr/lib/libSDL2-2.0.so.0.3200.76 \
   /usr/lib/libSDL2main.a \
   /usr/lib/libc.so.6 \
   /usr/lib/libc_nonshared.a \
@@ -1889,6 +1889,8 @@ CMakeFiles/snake_game.dir/src/main.cpp.o:
 /usr/lib/libmvec.so.1:
 
 /usr/lib/libm.so.6:
+
+/usr/lib/libSDL2-2.0.so.0.3200.76:
 
 /usr/lib/ld-linux-x86-64.so.2:
 
@@ -2325,8 +2327,6 @@ CMakeFiles/snake_game.dir/src/Body.cpp.o:
 /usr/include/bits/types/FILE.h:
 
 /usr/include/c++/16/bits/exception_defines.h:
-
-/usr/lib/libSDL2-2.0.so.0.3200.74:
 
 /usr/include/c++/16/bits/vector.tcc:
 

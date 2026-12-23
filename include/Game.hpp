@@ -16,4 +16,8 @@ private:
 
     Snake _snake;
     bool _running = true;
+    bool _game_over = false;
+
+    void update();
+    bool hitsWall() const;
 };

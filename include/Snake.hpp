@@ -23,5 +23,6 @@ public:
     bool move();
 
     bool getHasUpdated() const;
+    const Body& getHead() const { return _body.front(); }
 
 };

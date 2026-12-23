@@ -8,8 +8,8 @@ set(CMAKE_DEPENDS_GENERATOR "Unix Makefiles")
 set(CMAKE_MAKEFILE_DEPENDS
   "CMakeCache.txt"
   "/home/help/programs/snake-game-cpp/CMakeLists.txt"
-  "CMakeFiles/4.5.1/CMakeCXXCompiler.cmake"
-  "CMakeFiles/4.5.1/CMakeSystem.cmake"
+  "CMakeFiles/4.5.2/CMakeCXXCompiler.cmake"
+  "CMakeFiles/4.5.2/CMakeSystem.cmake"
   "CMakeFiles/VerifyGlobs.cmake"
   "CMakeFiles/cmake.verify_globs"
   "/usr/lib/cmake/SDL2/SDL2Config.cmake"

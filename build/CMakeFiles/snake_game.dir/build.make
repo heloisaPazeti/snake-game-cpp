@@ -160,7 +160,7 @@ snake_game: CMakeFiles/snake_game.dir/src/Snake.cpp.o
 snake_game: CMakeFiles/snake_game.dir/src/main.cpp.o
 snake_game: CMakeFiles/snake_game.dir/build.make
 snake_game: CMakeFiles/snake_game.dir/compiler_depend.ts
-snake_game: /usr/lib/libSDL2-2.0.so.0.3200.74
+snake_game: /usr/lib/libSDL2-2.0.so.0.3200.76
 snake_game: /usr/lib/libSDL2main.a
 snake_game: CMakeFiles/snake_game.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/help/programs/snake-game-cpp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable snake_game"

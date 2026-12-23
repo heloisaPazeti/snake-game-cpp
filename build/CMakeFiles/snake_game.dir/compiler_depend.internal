@@ -1877,7 +1877,7 @@ snake_game
  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so
  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libstdc++.so
  /usr/lib/ld-linux-x86-64.so.2
- /usr/lib/libSDL2-2.0.so.0.3200.74
+ /usr/lib/libSDL2-2.0.so.0.3200.76
  /usr/lib/libSDL2main.a
  /usr/lib/libc.so.6
  /usr/lib/libc_nonshared.a

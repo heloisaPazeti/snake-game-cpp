@@ -27,6 +27,7 @@ void Snake::draw(SDL_Renderer* renderer) {
 
 void Snake::updateDirection(Config::Direction direction) {
 
+    if (_has_updated) return;
     if ((isVertical(direction) && !isVertical(_direction)) || (!isVertical(direction) && isVertical(_direction))) {
         _direction = direction;
         _has_updated = true;
