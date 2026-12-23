@@ -348,6 +348,8 @@ CMakeFiles/snake_game.dir/src/Game.cpp.o: \
  /home/help/programs/snake-game-cpp/include/Snake.hpp \
  /home/help/programs/snake-game-cpp/include/Body.hpp \
  /home/help/programs/snake-game-cpp/include/Config.hpp \
+ /home/help/programs/snake-game-cpp/include/Pos.hpp \
  /usr/include/SDL2/SDL_render.h \
+ /home/help/programs/snake-game-cpp/include/Fruit.hpp \
  /home/help/programs/snake-game-cpp/include/Renderer.hpp \
  /usr/include/SDL2/SDL_image.h /usr/include/SDL2/SDL.h

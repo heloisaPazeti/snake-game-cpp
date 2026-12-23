@@ -2,6 +2,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/snake_game.dir/link.d"
   "CMakeFiles/snake_game.dir/src/Body.cpp.o"
   "CMakeFiles/snake_game.dir/src/Body.cpp.o.d"
+  "CMakeFiles/snake_game.dir/src/Fruit.cpp.o"
+  "CMakeFiles/snake_game.dir/src/Fruit.cpp.o.d"
   "CMakeFiles/snake_game.dir/src/Game.cpp.o"
   "CMakeFiles/snake_game.dir/src/Game.cpp.o.d"
   "CMakeFiles/snake_game.dir/src/Renderer.cpp.o"

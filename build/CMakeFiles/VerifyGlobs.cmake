@@ -5,6 +5,7 @@
 file(GLOB NEW_GLOB LIST_DIRECTORIES true "/home/help/programs/snake-game-cpp/src/*.cpp")
 set(OLD_GLOB
   "/home/help/programs/snake-game-cpp/src/Body.cpp"
+  "/home/help/programs/snake-game-cpp/src/Fruit.cpp"
   "/home/help/programs/snake-game-cpp/src/Game.cpp"
   "/home/help/programs/snake-game-cpp/src/Renderer.cpp"
   "/home/help/programs/snake-game-cpp/src/Snake.cpp"

@@ -3,6 +3,7 @@ snake_game: \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o \
   CMakeFiles/snake_game.dir/src/Body.cpp.o \
+  CMakeFiles/snake_game.dir/src/Fruit.cpp.o \
   CMakeFiles/snake_game.dir/src/Game.cpp.o \
   CMakeFiles/snake_game.dir/src/Renderer.cpp.o \
   CMakeFiles/snake_game.dir/src/Snake.cpp.o \
@@ -48,6 +49,8 @@ snake_game: \
 /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o:
 
 CMakeFiles/snake_game.dir/src/Body.cpp.o:
+
+CMakeFiles/snake_game.dir/src/Fruit.cpp.o:
 
 CMakeFiles/snake_game.dir/src/Game.cpp.o:
 

@@ -315,4 +315,6 @@ CMakeFiles/snake_game.dir/src/main.cpp.o: \
  /usr/include/c++/16/bits/vector.tcc \
  /home/help/programs/snake-game-cpp/include/Body.hpp \
  /home/help/programs/snake-game-cpp/include/Config.hpp \
- /usr/include/SDL2/SDL_render.h
+ /home/help/programs/snake-game-cpp/include/Pos.hpp \
+ /usr/include/SDL2/SDL_render.h \
+ /home/help/programs/snake-game-cpp/include/Fruit.hpp

@@ -61,6 +61,7 @@ CMakeFiles/snake_game.dir/src/Snake.cpp.o: \
  /usr/include/c++/16/bits/invoke.h /usr/include/c++/16/bits/ranges_util.h \
  /home/help/programs/snake-game-cpp/include/Body.hpp \
  /home/help/programs/snake-game-cpp/include/Config.hpp \
+ /home/help/programs/snake-game-cpp/include/Pos.hpp \
  /usr/include/SDL2/SDL.h /usr/include/SDL2/SDL_main.h \
  /usr/include/SDL2/SDL_stdinc.h /usr/include/SDL2/SDL_config.h \
  /usr/include/SDL2/SDL_platform.h /usr/include/SDL2/begin_code.h \

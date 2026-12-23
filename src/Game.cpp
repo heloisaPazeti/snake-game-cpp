@@ -14,7 +14,7 @@ constexpr double kFixedTimeStep = 1.0 / 10.0; // Game logic runs at 10 updates/s
 constexpr double kMaxFrameTime  = 0.25;       // Clamp to avoid the "spiral of death"
 }
 
-Game::Game() : _snake(Config::LOGICAL_WIDTH/2,Config::LOGICAL_HEIGHT/2) {};
+Game::Game() : _snake(Pos{Config::LOGICAL_WIDTH/2,Config::LOGICAL_HEIGHT/2}), _fruit() {};
 
 void Game::run() {
 
@@ -87,11 +87,19 @@ void Game::processInput(SDL_Event event) {
 bool Game::hitsWall() const {
 
     const Body& head = _snake.getHead();
-    const int x = head.getPositionX();
-    const int y = head.getPositionY();
+    const Pos pos = head.getPos();
 
-    return (x < 0 ) || (x + Config::CELL_SIZE > Config::LOGICAL_WIDTH) ||
-            (y < 0 ) || (y + Config::CELL_SIZE > Config::LOGICAL_HEIGHT);
+    return (pos.x < 0 ) || (pos.x + Config::CELL_SIZE > Config::LOGICAL_WIDTH) ||
+            (pos.y < 0 ) || (pos.y + Config::CELL_SIZE > Config::LOGICAL_HEIGHT);
+}
+
+bool Game::hitsFruit() const {
+
+    const Body& head = _snake.getHead();
+    const Pos head_pos = head.getPos();
+    const Pos fruit_pos = _fruit.getPos();
+
+    return head_pos == fruit_pos;
 }
 
 void Game::update() {
@@ -100,7 +108,12 @@ void Game::update() {
 
     _snake.move();
 
-    if (hitsWall()) _game_over = true;
+    if (hitsWall()) {
+        _game_over = true;
+        return;
+    }
+
+    if (hitsFruit()) _fruit.setNewPos();
 }
 
 
@@ -114,6 +127,7 @@ void Game::render(SDL_Renderer* renderer) {
     SDL_RenderFillRect(renderer, &gameArea);
 
     _snake.draw(renderer);
+    _fruit.draw(renderer);
 
     SDL_RenderPresent(renderer);
 }

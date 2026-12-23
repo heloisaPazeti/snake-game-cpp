@@ -4,6 +4,7 @@
 
 #include "Body.hpp"
 #include "Config.hpp"
+#include "Pos.hpp"
 
 class Snake {
 
@@ -16,7 +17,7 @@ private:
 
 public:
 
-    Snake(int start_pos_x, int start_pos_y);
+    Snake(Pos pos);
     void draw(SDL_Renderer* renderer);
 
     void updateDirection(Config::Direction direction);

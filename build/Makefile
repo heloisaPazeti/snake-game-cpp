@@ -162,6 +162,30 @@ src/Body.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake_game.dir/build.make CMakeFiles/snake_game.dir/src/Body.cpp.s
 .PHONY : src/Body.cpp.s
 
+src/Fruit.o: src/Fruit.cpp.o
+.PHONY : src/Fruit.o
+
+# target to build an object file
+src/Fruit.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake_game.dir/build.make CMakeFiles/snake_game.dir/src/Fruit.cpp.o
+.PHONY : src/Fruit.cpp.o
+
+src/Fruit.i: src/Fruit.cpp.i
+.PHONY : src/Fruit.i
+
+# target to preprocess a source file
+src/Fruit.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake_game.dir/build.make CMakeFiles/snake_game.dir/src/Fruit.cpp.i
+.PHONY : src/Fruit.cpp.i
+
+src/Fruit.s: src/Fruit.cpp.s
+.PHONY : src/Fruit.s
+
+# target to generate assembly for a file
+src/Fruit.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake_game.dir/build.make CMakeFiles/snake_game.dir/src/Fruit.cpp.s
+.PHONY : src/Fruit.cpp.s
+
 src/Game.o: src/Game.cpp.o
 .PHONY : src/Game.o
 
@@ -270,6 +294,9 @@ help:
 	@echo "... src/Body.o"
 	@echo "... src/Body.i"
 	@echo "... src/Body.s"
+	@echo "... src/Fruit.o"
+	@echo "... src/Fruit.i"
+	@echo "... src/Fruit.s"
 	@echo "... src/Game.o"
 	@echo "... src/Game.i"
 	@echo "... src/Game.s"

@@ -1,6 +1,9 @@
+#pragma once
+
 #include <SDL.h>
 
 #include "Snake.hpp"
+#include "Fruit.hpp"
 
 class Game {
     
@@ -15,9 +18,11 @@ public:
 private:
 
     Snake _snake;
+    Fruit _fruit;
     bool _running = true;
     bool _game_over = false;
 
     void update();
     bool hitsWall() const;
+    bool hitsFruit() const;
 };

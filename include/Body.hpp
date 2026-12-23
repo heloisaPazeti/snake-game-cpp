@@ -1,6 +1,7 @@
 #pragma once
 
 #include "Config.hpp"
+#include "Pos.hpp"
 #include <SDL.h>
 #include <SDL_render.h>
 
@@ -8,15 +9,13 @@ class Body {
 
 private:
 
-    int _x;
-    int _y;
+    Pos _pos;
 
 public:
 
-    Body(int x, int y);
+    Body(Pos pos);
     void draw(SDL_Renderer* renderer);
     void move(Config::Direction direction);
     
-    int getPositionX() const {return _x;};
-    int getPositionY() const {return _y;};
+    Pos getPos() const { return _pos; };
 };

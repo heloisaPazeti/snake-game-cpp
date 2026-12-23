@@ -14,9 +14,9 @@ bool isVertical(Config::Direction dir) {
 }
 }
 
-Snake::Snake(int start_pos_x, int start_pos_y) 
+Snake::Snake(Pos start_pos) 
 {
-    _body.push_back(Body(start_pos_x, start_pos_y));
+    _body.push_back(Body(start_pos));
 }
 
 void Snake::draw(SDL_Renderer* renderer) {
