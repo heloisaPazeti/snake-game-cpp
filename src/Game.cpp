@@ -109,7 +109,7 @@ void Game::render(SDL_Renderer* renderer) {
     SDL_SetRenderDrawColor(renderer, 0, 0, 0, 255);
     SDL_RenderClear(renderer);
 
-    SDL_SetRenderDrawColor(renderer, 20, 20, 30, 255);
+    SDL_SetRenderDrawColor(renderer, 1, 90, 1, 255);
     const SDL_Rect gameArea{0, 0, Config::LOGICAL_WIDTH, Config::LOGICAL_HEIGHT};
     SDL_RenderFillRect(renderer, &gameArea);
 

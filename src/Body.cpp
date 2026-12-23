@@ -9,7 +9,7 @@ Body::Body(int x, int y) : _x(x), _y(y) {}
 
 void Body::draw(SDL_Renderer* renderer) {
 
-    SDL_SetRenderDrawColor(renderer, 245, 7, 19, 255);
+    SDL_SetRenderDrawColor(renderer, 20, 26, 20, 255);
     const SDL_Rect bodyPart{_x, _y, Config::CELL_SIZE, Config::CELL_SIZE};
     SDL_RenderFillRect(renderer, &bodyPart);
 }
