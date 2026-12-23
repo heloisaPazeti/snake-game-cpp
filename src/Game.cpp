@@ -113,7 +113,10 @@ void Game::update() {
         return;
     }
 
-    if (hitsFruit()) _fruit.setNewPos();
+    if (hitsFruit()) {
+        _fruit.setNewPos();
+        _snake.eat();
+    }
 }
 
 

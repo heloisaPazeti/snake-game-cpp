@@ -18,12 +18,14 @@ private:
 public:
 
     Snake(Pos pos);
-    void draw(SDL_Renderer* renderer);
 
-    void updateDirection(Config::Direction direction);
     bool move();
-
     bool getHasUpdated() const;
+
     const Body& getHead() const { return _body.front(); }
+
+    void eat();
+    void draw(SDL_Renderer* renderer);
+    void updateDirection(Config::Direction direction);
 
 };

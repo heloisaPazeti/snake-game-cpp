@@ -36,11 +36,20 @@ void Snake::updateDirection(Config::Direction direction) {
 
 bool Snake::move() {
     
-    _body[0].move(_direction);
+    Body new_head = _body.front();
+    new_head.move(_direction);
+
+    _body.insert(_body.begin(), new_head);
+    _body.pop_back();
+
     _has_updated = false;
 
     return true;
+}
 
+void Snake::eat() {
+
+    _body.push_back(Body(_body.back().getPos()));
 }
 
 bool Snake::getHasUpdated() const { return _has_updated; }

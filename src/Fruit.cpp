@@ -14,11 +14,11 @@ namespace {
     }
 
     Pos randomPos() {
-        std::uniform_int_distribution<int> dist(0, Config::LOGICAL_WIDTH/Config::CELL_SIZE);
-        int x = Config::CELL_SIZE * dist(randomEngine());
+        std::uniform_int_distribution<int> dist(0, Config::LOGICAL_WIDTH/Config::CELL_SIZE - 1);
+        const int x = Config::CELL_SIZE * dist(randomEngine());
 
-        std::uniform_int_distribution<int> size(0, Config::LOGICAL_HEIGHT/Config::CELL_SIZE);
-        int y = Config::CELL_SIZE * size(randomEngine());
+        std::uniform_int_distribution<int> size(0, Config::LOGICAL_HEIGHT/Config::CELL_SIZE - 1);
+        const int y = Config::CELL_SIZE * size(randomEngine());
 
         return Pos {x, y};
     }
