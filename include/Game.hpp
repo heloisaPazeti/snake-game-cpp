@@ -12,8 +12,6 @@ public:
     Game();
 
     void run();
-    void render(SDL_Renderer* renderer);
-    void processInput(SDL_Event event);
         
 private:
 
@@ -23,6 +21,10 @@ private:
     bool _game_over = false;
 
     void update();
+    void reset();
+    void render(SDL_Renderer* renderer);
+    void processInput(SDL_Event event);
+
     bool hitsWall() const;
     bool hitsFruit() const;
 };

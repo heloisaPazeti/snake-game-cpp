@@ -19,11 +19,12 @@ public:
 
     Snake(Pos pos);
 
-    bool move();
     bool getHasUpdated() const;
+    bool hitsSelf() const;
 
     const Body& getHead() const { return _body.front(); }
 
+    void move();
     void eat();
     void draw(SDL_Renderer* renderer);
     void updateDirection(Config::Direction direction);

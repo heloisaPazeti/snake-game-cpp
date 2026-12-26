@@ -1,4 +1,5 @@
 #include <SDL.h>
+#include <SDL_keycode.h>
 #include <chrono>
 
 #include "Game.hpp"
@@ -8,13 +9,14 @@
 
 namespace {
 
+constexpr Pos START_POS = {Config::LOGICAL_WIDTH/2,Config::LOGICAL_HEIGHT/2};
 
 // ----------------------- FRAME RATE ----------------------- 
 constexpr double kFixedTimeStep = 1.0 / 10.0; // Game logic runs at 10 updates/s
 constexpr double kMaxFrameTime  = 0.25;       // Clamp to avoid the "spiral of death"
 }
 
-Game::Game() : _snake(Pos{Config::LOGICAL_WIDTH/2,Config::LOGICAL_HEIGHT/2}), _fruit() {};
+Game::Game() : _snake(START_POS), _fruit() {};
 
 void Game::run() {
 
@@ -63,6 +65,18 @@ void Game::processInput(SDL_Event event) {
         _running = false;
     }
     else if (event.type == SDL_KEYDOWN && event.key.repeat == 0) {
+
+        if (_game_over) {
+
+            if (event.key.keysym.sym == SDLK_r)
+                reset();
+            else if (event.key.keysym.sym == SDLK_ESCAPE) 
+                _running = false;
+
+            return;
+        }
+
+
         switch (event.key.keysym.sym) {
             case SDLK_UP:
             case SDLK_w:
@@ -84,6 +98,46 @@ void Game::processInput(SDL_Event event) {
     }
 }
 
+void Game::update() {
+    
+    if (_game_over)
+        return;
+
+    _snake.move();
+
+    if (hitsWall() || _snake.hitsSelf()) {
+        _game_over = true;
+        return;
+    }
+
+    if (hitsFruit()) {
+        _fruit.setNewPos();
+        _snake.eat();
+    }
+}
+
+void Game::reset() {
+
+    _snake = Snake(START_POS);
+    _fruit.setNewPos();
+    _game_over = false;
+}
+
+void Game::render(SDL_Renderer* renderer) {
+
+    SDL_SetRenderDrawColor(renderer, 0, 0, 0, 255);
+    SDL_RenderClear(renderer);
+
+    SDL_SetRenderDrawColor(renderer, 1, 90, 1, 255);
+    const SDL_Rect gameArea{0, 0, Config::LOGICAL_WIDTH, Config::LOGICAL_HEIGHT};
+    SDL_RenderFillRect(renderer, &gameArea);
+
+    _snake.draw(renderer);
+    _fruit.draw(renderer);
+
+    SDL_RenderPresent(renderer);
+}
+
 bool Game::hitsWall() const {
 
     const Body& head = _snake.getHead();
@@ -100,37 +154,4 @@ bool Game::hitsFruit() const {
     const Pos fruit_pos = _fruit.getPos();
 
     return head_pos == fruit_pos;
-}
-
-void Game::update() {
-    
-    if (_game_over) return;
-
-    _snake.move();
-
-    if (hitsWall()) {
-        _game_over = true;
-        return;
-    }
-
-    if (hitsFruit()) {
-        _fruit.setNewPos();
-        _snake.eat();
-    }
-}
-
-
-void Game::render(SDL_Renderer* renderer) {
-
-    SDL_SetRenderDrawColor(renderer, 0, 0, 0, 255);
-    SDL_RenderClear(renderer);
-
-    SDL_SetRenderDrawColor(renderer, 1, 90, 1, 255);
-    const SDL_Rect gameArea{0, 0, Config::LOGICAL_WIDTH, Config::LOGICAL_HEIGHT};
-    SDL_RenderFillRect(renderer, &gameArea);
-
-    _snake.draw(renderer);
-    _fruit.draw(renderer);
-
-    SDL_RenderPresent(renderer);
 }

@@ -34,7 +34,12 @@ void Snake::updateDirection(Config::Direction direction) {
     }
 }
 
-bool Snake::move() {
+void Snake::eat() {
+
+    _body.push_back(Body(_body.back().getPos()));
+}
+
+void Snake::move() {
     
     Body new_head = _body.front();
     new_head.move(_direction);
@@ -43,13 +48,18 @@ bool Snake::move() {
     _body.pop_back();
 
     _has_updated = false;
-
-    return true;
 }
 
-void Snake::eat() {
+bool Snake::hitsSelf() const {
 
-    _body.push_back(Body(_body.back().getPos()));
+    const Pos head_pos = _body.front().getPos();
+
+    for (int i = 1; i < _body.size(); i++) {
+        if(_body[i].getPos() == head_pos)
+            return true;
+    }
+
+    return false;
 }
 
 bool Snake::getHasUpdated() const { return _has_updated; }
