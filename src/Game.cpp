@@ -1,11 +1,17 @@
 #include <SDL.h>
+#include <SDL_filesystem.h>
 #include <SDL_keycode.h>
+#include <SDL_log.h>
+#include <SDL_ttf.h>
 #include <chrono>
+#include <memory.h>
+#include <memory>
 
 #include "Game.hpp"
 #include "Snake.hpp"
 #include "Renderer.hpp"
 #include "Config.hpp"
+#include "TextRenderer.hpp"
 
 namespace {
 
@@ -28,6 +34,14 @@ void Game::run() {
 
     if (renderer == NULL)
         printf("Renderer could not be created! SDL Error: %s\n", SDL_GetError());
+
+    if (TTF_Init() < 0) SDL_Log("Error on TTF: %s", TTF_GetError());
+
+    char* base = SDL_GetBasePath();
+    const std::string dir = base ? base : "";
+    SDL_free(base);
+
+    _text = std::make_unique<TextRenderer>(dir + "assets/fonts/ARCADECLASSIC.TTF", 16);
 
     using Clock = std::chrono::steady_clock;
 
@@ -52,10 +66,12 @@ void Game::run() {
         while (accumulator >= kFixedTimeStep) {
             update();
             accumulator -= kFixedTimeStep;
-            if(!_game_over) render(renderer);
+            render(renderer);
         }
     }
 
+    _text.reset();
+    TTF_Quit();
     window.close();
 }
 
@@ -134,6 +150,9 @@ void Game::render(SDL_Renderer* renderer) {
 
     _snake.draw(renderer);
     _fruit.draw(renderer);
+
+    if(_game_over)
+        _text->draw(renderer, "GAME OVER", START_POS);
 
     SDL_RenderPresent(renderer);
 }

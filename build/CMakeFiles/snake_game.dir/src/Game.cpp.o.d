@@ -232,7 +232,9 @@ CMakeFiles/snake_game.dir/src/Game.cpp.o: \
  /usr/include/SDL2/SDL_render.h /usr/include/SDL2/SDL_shape.h \
  /usr/include/SDL2/SDL_system.h /usr/include/SDL2/SDL_timer.h \
  /usr/include/SDL2/SDL_version.h /usr/include/SDL2/SDL_locale.h \
- /usr/include/SDL2/SDL_misc.h /usr/include/SDL2/SDL_keycode.h \
+ /usr/include/SDL2/SDL_misc.h /usr/include/SDL2/SDL_filesystem.h \
+ /usr/include/SDL2/SDL_keycode.h /usr/include/SDL2/SDL_log.h \
+ /usr/include/SDL2/SDL_ttf.h /usr/include/SDL2/SDL.h \
  /usr/include/c++/16/chrono /usr/include/c++/16/bits/chrono.h \
  /usr/include/c++/16/ratio /usr/include/c++/16/cstdint \
  /usr/include/c++/16/ctime /usr/include/time.h /usr/include/bits/time.h \
@@ -343,7 +345,17 @@ CMakeFiles/snake_game.dir/src/Game.cpp.o: \
  /usr/include/c++/16/bits/formatfwd.h \
  /usr/include/c++/16/bits/ranges_algobase.h \
  /usr/include/c++/16/bits/unicode.h \
- /usr/include/c++/16/bits/unicode-data.h \
+ /usr/include/c++/16/bits/unicode-data.h /usr/include/memory.h \
+ /usr/include/c++/16/memory \
+ /usr/include/c++/16/bits/stl_raw_storage_iter.h \
+ /usr/include/c++/16/bits/shared_ptr_atomic.h \
+ /usr/include/c++/16/bits/atomic_base.h \
+ /usr/include/c++/16/bits/atomic_lockfree_defines.h \
+ /usr/include/c++/16/bits/atomic_wait.h \
+ /usr/include/c++/16/backward/auto_ptr.h \
+ /usr/include/c++/16/bits/ranges_uninitialized.h \
+ /usr/include/c++/16/pstl/glue_memory_defs.h \
+ /usr/include/c++/16/pstl/execution_defs.h \
  /home/help/programs/snake-game-cpp/include/Game.hpp \
  /home/help/programs/snake-game-cpp/include/Snake.hpp \
  /home/help/programs/snake-game-cpp/include/Body.hpp \
@@ -351,5 +363,7 @@ CMakeFiles/snake_game.dir/src/Game.cpp.o: \
  /home/help/programs/snake-game-cpp/include/Pos.hpp \
  /usr/include/SDL2/SDL_render.h \
  /home/help/programs/snake-game-cpp/include/Fruit.hpp \
+ /home/help/programs/snake-game-cpp/include/TextRenderer.hpp \
+ /usr/include/SDL2/SDL_rect.h /usr/include/SDL2/SDL_surface.h \
  /home/help/programs/snake-game-cpp/include/Renderer.hpp \
- /usr/include/SDL2/SDL_image.h /usr/include/SDL2/SDL.h
+ /usr/include/SDL2/SDL_image.h

@@ -16,6 +16,12 @@ A recreation of the original Snake Game in C++, developed without a game engine.
 - Handle collisions (death and scoring)
 - Score tracking
 
-## References
+## References & Tutorials
 
+- [https://playsnake.org/](The Snake Game)
 - [JCalvarez Github](https://github.com/jcalvarezj/snake)
+- [https://dev.to/deusinmachina/sdl-tutorial-in-c-part-2-displaying-text-o55](SDL Tutorial: Displaying Text)
+
+## Credits
+
+- [https://www.1001fonts.com/arcadeclassic-font.html](ARCADE FONT)

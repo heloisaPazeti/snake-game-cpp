@@ -1,9 +1,11 @@
 #pragma once
 
 #include <SDL.h>
+#include <memory>
 
 #include "Snake.hpp"
 #include "Fruit.hpp"
+#include "TextRenderer.hpp"
 
 class Game {
     
@@ -27,4 +29,6 @@ private:
 
     bool hitsWall() const;
     bool hitsFruit() const;
+
+    std::unique_ptr<TextRenderer> _text;
 };
