@@ -13,4 +13,7 @@ constexpr int CELL_SIZE = 8;
 
 // ----------------------- MOVEMENT ----------------------- 
 enum class Direction { UP, DOWN, LEFT, RIGHT};
+
+// ----------------------- HUD ----------------------- 
+constexpr int HUD_HEIGHT = 24;
 }

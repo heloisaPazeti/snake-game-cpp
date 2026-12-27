@@ -1,4 +1,5 @@
 #include "Renderer.hpp"
+#include "Config.hpp"
 #include <SDL.h>
 #include <SDL_hints.h>
 #include <SDL_render.h>
@@ -21,7 +22,7 @@ Renderer::Renderer(const char* title, int windowWidth, int windowHeight, int log
     if (renderer == NULL)
         printf("SDL could not create renderer! SDL Error: %s\n", SDL_GetError());
 
-    SDL_RenderSetLogicalSize(renderer, logicalWidth, logicalHeight);
+    SDL_RenderSetLogicalSize(renderer, logicalWidth, logicalHeight + Config::HUD_HEIGHT);
     SDL_RenderSetIntegerScale(renderer, SDL_TRUE);
 }
 

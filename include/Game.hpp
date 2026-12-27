@@ -21,6 +21,7 @@ private:
     Fruit _fruit;
     bool _running = true;
     bool _game_over = false;
+    int _score = 0;
 
     void update();
     void reset();

@@ -234,6 +234,7 @@ CMakeFiles/snake_game.dir/src/Renderer.cpp.o: \
  /usr/include/SDL2/SDL_system.h /usr/include/SDL2/SDL_timer.h \
  /usr/include/SDL2/SDL_version.h /usr/include/SDL2/SDL_locale.h \
  /usr/include/SDL2/SDL_misc.h /usr/include/SDL2/SDL_image.h \
- /usr/include/SDL2/SDL.h /usr/include/SDL2/SDL_hints.h \
- /usr/include/SDL2/SDL_render.h /usr/include/SDL2/SDL_video.h \
- /usr/include/c++/16/cstdio
+ /usr/include/SDL2/SDL.h \
+ /home/help/programs/snake-game-cpp/include/Config.hpp \
+ /usr/include/SDL2/SDL_hints.h /usr/include/SDL2/SDL_render.h \
+ /usr/include/SDL2/SDL_video.h /usr/include/c++/16/cstdio

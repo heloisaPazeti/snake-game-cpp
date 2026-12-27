@@ -1216,6 +1216,7 @@ CMakeFiles/snake_game.dir/src/Game.cpp.o: /home/help/programs/snake-game-cpp/src
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xtestintrin.h
 
 CMakeFiles/snake_game.dir/src/Renderer.cpp.o: /home/help/programs/snake-game-cpp/src/Renderer.cpp \
+  /home/help/programs/snake-game-cpp/include/Config.hpp \
   /home/help/programs/snake-game-cpp/include/Renderer.hpp \
   /usr/include/SDL2/SDL.h \
   /usr/include/SDL2/SDL_assert.h \

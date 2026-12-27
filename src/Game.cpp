@@ -2,10 +2,13 @@
 #include <SDL_filesystem.h>
 #include <SDL_keycode.h>
 #include <SDL_log.h>
+#include <SDL_render.h>
 #include <SDL_ttf.h>
 #include <chrono>
+#include <cstdlib>
 #include <memory.h>
 #include <memory>
+#include <string>
 
 #include "Game.hpp"
 #include "Snake.hpp"
@@ -129,6 +132,7 @@ void Game::update() {
     if (hitsFruit()) {
         _fruit.setNewPos();
         _snake.eat();
+        _score++;
     }
 }
 
@@ -144,15 +148,25 @@ void Game::render(SDL_Renderer* renderer) {
     SDL_SetRenderDrawColor(renderer, 0, 0, 0, 255);
     SDL_RenderClear(renderer);
 
-    SDL_SetRenderDrawColor(renderer, 1, 90, 1, 255);
+    SDL_Rect screen;
+    SDL_RenderGetViewport(renderer, &screen);
+
+    const SDL_Rect hud{screen.x, screen.y + Config::HUD_HEIGHT, Config::LOGICAL_WIDTH, Config::LOGICAL_HEIGHT};
+    SDL_RenderSetViewport(renderer, &hud);
+    
+    SDL_SetRenderDrawColor(renderer, 0, 90, 0, 255);
     const SDL_Rect gameArea{0, 0, Config::LOGICAL_WIDTH, Config::LOGICAL_HEIGHT};
     SDL_RenderFillRect(renderer, &gameArea);
 
     _snake.draw(renderer);
     _fruit.draw(renderer);
 
+    SDL_RenderSetViewport(renderer, &screen);
+
+    _text->drawCentered(renderer, std::to_string(_score), 0);
+
     if(_game_over)
-        _text->draw(renderer, "GAME OVER", START_POS);
+        _text->drawCentered(renderer, "GAME OVER", Config::HUD_HEIGHT + 120);
 
     SDL_RenderPresent(renderer);
 }

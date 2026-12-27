@@ -1220,6 +1220,7 @@ CMakeFiles/snake_game.dir/src/Game.cpp.o
 
 CMakeFiles/snake_game.dir/src/Renderer.cpp.o
  /home/help/programs/snake-game-cpp/src/Renderer.cpp
+ /home/help/programs/snake-game-cpp/include/Config.hpp
  /home/help/programs/snake-game-cpp/include/Renderer.hpp
  /usr/include/SDL2/SDL.h
  /usr/include/SDL2/SDL_assert.h

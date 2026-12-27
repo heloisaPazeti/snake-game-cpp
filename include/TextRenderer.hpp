@@ -8,6 +8,7 @@
 #include <SDL_ttf.h>
 #include <string>
 
+#include "Config.hpp"
 #include "Pos.hpp"
 
 class TextRenderer {
@@ -32,6 +33,14 @@ public:
         SDL_RenderCopy(renderer, texture, nullptr, &rect);
         SDL_DestroyTexture(texture);
         SDL_FreeSurface(surface);
+    }
+
+    void drawCentered(SDL_Renderer* renderer, const std::string& text, int y) {
+
+        if (!_font) return;
+        int w = 0, h = 0;
+        TTF_SizeUTF8(_font, text.c_str(), &w, &h);
+        draw(renderer, text, {(Config::LOGICAL_WIDTH-w)/2, y});
     }
 
 private:
