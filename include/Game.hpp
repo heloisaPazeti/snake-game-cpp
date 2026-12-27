@@ -17,15 +17,18 @@ public:
         
 private:
 
+    enum class State { MENU, PLAYING, GAME_OVER};
+    State _state = State::MENU;
+
     Snake _snake;
     Fruit _fruit;
     bool _running = true;
-    bool _game_over = false;
     int _score = 0;
 
     void update();
     void reset();
     void render(SDL_Renderer* renderer);
+    void renderField(SDL_Renderer* renderer);
     void processInput(SDL_Event event);
 
     bool hitsWall() const;

@@ -80,18 +80,17 @@ void Game::run() {
 
 void Game::processInput(SDL_Event event) {
 
-    if (event.type == SDL_QUIT) {
-        _running = false;
-    }
+    if (event.type == SDL_QUIT) _running = false;
     else if (event.type == SDL_KEYDOWN && event.key.repeat == 0) {
 
-        if (_game_over) {
+        if (_state == State::MENU) {
+            _state = State::PLAYING;
+            return;
+        }
 
-            if (event.key.keysym.sym == SDLK_r)
-                reset();
-            else if (event.key.keysym.sym == SDLK_ESCAPE) 
-                _running = false;
-
+        if (_state == State::GAME_OVER) {
+            if (event.key.keysym.sym == SDLK_r) reset();
+            else if (event.key.keysym.sym == SDLK_ESCAPE) _running = false;
             return;
         }
 
@@ -119,13 +118,13 @@ void Game::processInput(SDL_Event event) {
 
 void Game::update() {
     
-    if (_game_over)
-        return;
+
+    if(_state != State::PLAYING) return;
 
     _snake.move();
 
     if (hitsWall() || _snake.hitsSelf()) {
-        _game_over = true;
+        _state = State::GAME_OVER;
         return;
     }
 
@@ -140,13 +139,30 @@ void Game::reset() {
 
     _snake = Snake(START_POS);
     _fruit.setNewPos();
-    _game_over = false;
+    _state = State::PLAYING;
 }
 
 void Game::render(SDL_Renderer* renderer) {
 
     SDL_SetRenderDrawColor(renderer, 0, 0, 0, 255);
     SDL_RenderClear(renderer);
+
+    if (_state == State::MENU) {
+        _text->drawCentered(renderer, "PRESS ANYTHING", Config::HUD_HEIGHT + 120);
+        _text->drawCentered(renderer, "TO START", Config::HUD_HEIGHT + 140);
+    }
+    else {
+        renderField(renderer);
+        _text->drawCentered(renderer, std::to_string(_score), 0);
+        
+        if(_state == State::GAME_OVER)
+            _text->drawCentered(renderer, "GAME OVER", Config::HUD_HEIGHT + 120);
+    }
+
+    SDL_RenderPresent(renderer);
+}
+
+void Game::renderField(SDL_Renderer* renderer) {
 
     SDL_Rect screen;
     SDL_RenderGetViewport(renderer, &screen);
@@ -162,13 +178,6 @@ void Game::render(SDL_Renderer* renderer) {
     _fruit.draw(renderer);
 
     SDL_RenderSetViewport(renderer, &screen);
-
-    _text->drawCentered(renderer, std::to_string(_score), 0);
-
-    if(_game_over)
-        _text->drawCentered(renderer, "GAME OVER", Config::HUD_HEIGHT + 120);
-
-    SDL_RenderPresent(renderer);
 }
 
 bool Game::hitsWall() const {
