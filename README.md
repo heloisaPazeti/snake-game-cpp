@@ -2,19 +2,26 @@
 
 A recreation of the original Snake Game in C++, developed without a game engine. The goal of this project is to recreate a classic game using C++ to gain a better understanding of the fundamentals of game development.
 
-## Implemented So Far
+- [](Play Game)
+
+## Implemented
 
 - Screen rendering (SDL2)
 - Game loop
 - Fixed timestep (10 FPS)
 - Player movement
+- Collision detection and handling
+- Random generation
+- Game Over
+- Score
+- State Machine
 
-## Next Steps
+## Controls
 
-- Collision detection
-- Food generation
-- Handle collisions (death and scoring)
-- Score tracking
+- arrows/awsd - movement
+- On Game Over:
+    - r - reset
+    - esc - exit
 
 ## References & Tutorials
 
