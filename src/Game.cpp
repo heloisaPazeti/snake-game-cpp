@@ -139,6 +139,7 @@ void Game::reset() {
 
     _snake = Snake(START_POS);
     _fruit.setNewPos();
+    _score = 0;
     _state = State::PLAYING;
 }
 
